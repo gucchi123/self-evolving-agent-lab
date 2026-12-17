@@ -1,0 +1,173 @@
+{
+ "source": "full_20261104.jsonl",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "args": {
+  "limit": 10,
+  "holdout_n": 5,
+  "sub": 5
+ },
+ "total_calls": 6550,
+ "runs": [
+  {
+   "method": "frozen",
+   "stream": "topic",
+   "file": "frozen_topic.jsonl",
+   "calls": 220,
+   "solve": 220,
+   "reflect": 0
+  },
+  {
+   "method": "frozen",
+   "stream": "procedure",
+   "file": "frozen_procedure.jsonl",
+   "calls": 220,
+   "solve": 220,
+   "reflect": 0
+  },
+  {
+   "method": "frozen",
+   "stream": "domain",
+   "file": "frozen_domain.jsonl",
+   "calls": 220,
+   "solve": 220,
+   "reflect": 0
+  },
+  {
+   "method": "frozen",
+   "stream": "composite",
+   "file": "frozen_composite.jsonl",
+   "calls": 325,
+   "solve": 325,
+   "reflect": 0
+  },
+  {
+   "method": "reasoningbank",
+   "stream": "topic",
+   "file": "reasoningbank_topic.jsonl",
+   "calls": 260,
+   "solve": 220,
+   "reflect": 40
+  },
+  {
+   "method": "reasoningbank",
+   "stream": "procedure",
+   "file": "reasoningbank_procedure.jsonl",
+   "calls": 260,
+   "solve": 220,
+   "reflect": 40
+  },
+  {
+   "method": "reasoningbank",
+   "stream": "domain",
+   "file": "reasoningbank_domain.jsonl",
+   "calls": 260,
+   "solve": 220,
+   "reflect": 40
+  },
+  {
+   "method": "reasoningbank",
+   "stream": "composite",
+   "file": "reasoningbank_composite.jsonl",
+   "calls": 375,
+   "solve": 325,
+   "reflect": 50
+  },
+  {
+   "method": "gepa",
+   "stream": "topic",
+   "file": "gepa_topic.jsonl",
+   "calls": 260,
+   "solve": 240,
+   "reflect": 20
+  },
+  {
+   "method": "gepa",
+   "stream": "procedure",
+   "file": "gepa_procedure.jsonl",
+   "calls": 256,
+   "solve": 240,
+   "reflect": 16
+  },
+  {
+   "method": "gepa",
+   "stream": "domain",
+   "file": "gepa_domain.jsonl",
+   "calls": 261,
+   "solve": 240,
+   "reflect": 21
+  },
+  {
+   "method": "gepa",
+   "stream": "composite",
+   "file": "gepa_composite.jsonl",
+   "calls": 365,
+   "solve": 345,
+   "reflect": 20
+  },
+  {
+   "method": "metaharness",
+   "stream": "topic",
+   "file": "metaharness_topic.jsonl",
+   "calls": 327,
+   "solve": 300,
+   "reflect": 27
+  },
+  {
+   "method": "metaharness",
+   "stream": "procedure",
+   "file": "metaharness_procedure.jsonl",
+   "calls": 256,
+   "solve": 240,
+   "reflect": 16
+  },
+  {
+   "method": "metaharness",
+   "stream": "domain",
+   "file": "metaharness_domain.jsonl",
+   "calls": 277,
+   "solve": 260,
+   "reflect": 17
+  },
+  {
+   "method": "metaharness",
+   "stream": "composite",
+   "file": "metaharness_composite.jsonl",
+   "calls": 409,
+   "solve": 385,
+   "reflect": 24
+  },
+  {
+   "method": "guarded",
+   "stream": "topic",
+   "file": "guarded_topic.jsonl",
+   "calls": 433,
+   "solve": 416,
+   "reflect": 17
+  },
+  {
+   "method": "guarded",
+   "stream": "procedure",
+   "file": "guarded_procedure.jsonl",
+   "calls": 474,
+   "solve": 454,
+   "reflect": 20
+  },
+  {
+   "method": "guarded",
+   "stream": "domain",
+   "file": "guarded_domain.jsonl",
+   "calls": 430,
+   "solve": 412,
+   "reflect": 18
+  },
+  {
+   "method": "guarded",
+   "stream": "composite",
+   "file": "guarded_composite.jsonl",
+   "calls": 662,
+   "solve": 645,
+   "reflect": 17
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "book_room": {
+    "label": "会議室の予約",
+    "required": [
+      "room",
+      "date",
+      "attendees"
+    ],
+    "defaults": {
+      "room": "第1会議室",
+      "date": "2026-11-02",
+      "attendees": 4
+    }
+  },
+  "order_supplies": {
+    "label": "備品の発注",
+    "required": [
+      "item",
+      "qty",
+      "date"
+    ],
+    "defaults": {
+      "item": "コピー用紙",
+      "qty": 1,
+      "date": "2026-11-04"
+    }
+  },
+  "register_visitor": {
+    "label": "来訪者の登録",
+    "required": [
+      "visitor",
+      "host",
+      "date"
+    ],
+    "defaults": {
+      "visitor": "未定",
+      "host": "総務課",
+      "date": "2026-11-02"
+    }
+  }
+}

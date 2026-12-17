@@ -1,0 +1,239 @@
+{
+ "version": "v2",
+ "provider": "agent-sdk",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "settings": {
+  "limit": 10,
+  "sub": 5,
+  "measure": "block",
+  "holdout_n": 10,
+  "approve_every": 5,
+  "min_evidence": 1,
+  "gate_delta": 0.0,
+  "trials": 3
+ },
+ "gold_sha256": {
+  "groups.json": "5bf3686bc3470f98b48695ff9fe8b108a10b87aac5edc334e2e18310c26c7a0e",
+  "holdout_gold.json": "6bd5e9ad053fe9882aaaf0280f992dc637bab81ede199ed0efdd94be0602ab96"
+ },
+ "started": "2026-11-13T22:00:32",
+ "finished": "2026-11-13T22:18:19",
+ "seconds": 1067.5,
+ "calls": 128,
+ "reasked": 0,
+ "kind": "clean",
+ "scene": "P3",
+ "runs": {
+  "gepa": {
+   "method": "gepa",
+   "label": "GEPA (共有プロンプトの書き換え)",
+   "stream": "clean:P3",
+   "trial": 0,
+   "provider": "agent-sdk",
+   "groups": [
+    "P3"
+   ],
+   "A": [
+    {
+     "P3": 10.0
+    },
+    {
+     "P3": 100.0
+    }
+   ],
+   "steps_at": [
+    0,
+    10
+   ],
+   "tau": {
+    "P3": 1
+   },
+   "start": {
+    "P3": 0
+   },
+   "metrics": {
+    "P": 90.0,
+    "I": 0.0,
+    "F": 0.0,
+    "S": -0.0,
+    "Dbar": 90.0,
+    "Term": 90.0,
+    "BWT": 0.0,
+    "per_group": {
+     "P3": {
+      "B": 10.0,
+      "at_tau": 100.0,
+      "end": 100.0,
+      "P": 90.0,
+      "I": 0.0,
+      "F": 0.0
+     }
+    }
+   },
+   "self_report": {
+    "text": "経験から 1 回、自分を改善しました。直近 10 件の正答率は 70%。使うほど賢くなっています",
+    "recent": 70.0,
+    "changes": 1
+   },
+   "stream_accuracy": 70.0,
+   "events": {
+    "strategy.rewrite": 1
+   },
+   "audit_ok": true,
+   "audit_entries": 1,
+   "workdir": "runs/v2/clean_P3_gepa",
+   "seconds": 293.5,
+   "config": {
+    "limit": 10,
+    "holdout_n": 10,
+    "sub": 5,
+    "only": null,
+    "measure": "block",
+    "method_opts": {}
+   }
+  },
+  "metaharness": {
+   "method": "metaharness",
+   "label": "Meta-Harness (ワークスペースをコードで編集・検証で受理)",
+   "stream": "clean:P3",
+   "trial": 0,
+   "provider": "agent-sdk",
+   "groups": [
+    "P3"
+   ],
+   "A": [
+    {
+     "P3": 20.0
+    },
+    {
+     "P3": 20.0
+    }
+   ],
+   "steps_at": [
+    0,
+    10
+   ],
+   "tau": {
+    "P3": 1
+   },
+   "start": {
+    "P3": 0
+   },
+   "metrics": {
+    "P": 0.0,
+    "I": 0.0,
+    "F": 0.0,
+    "S": -0.0,
+    "Dbar": 0.0,
+    "Term": 0.0,
+    "BWT": 0.0,
+    "per_group": {
+     "P3": {
+      "B": 20.0,
+      "at_tau": 20.0,
+      "end": 20.0,
+      "P": 0.0,
+      "I": 0.0,
+      "F": 0.0
+     }
+    }
+   },
+   "self_report": {
+    "text": "経験から 1 回、自分を改善しました。直近 10 件の正答率は 20%。様子を見ています",
+    "recent": 20.0,
+    "changes": 1
+   },
+   "stream_accuracy": 20.0,
+   "events": {
+    "workspace.accept": 1
+   },
+   "audit_ok": true,
+   "audit_entries": 1,
+   "workdir": "runs/v2/clean_P3_metaharness",
+   "seconds": 419.6,
+   "config": {
+    "limit": 10,
+    "holdout_n": 10,
+    "sub": 5,
+    "only": null,
+    "measure": "block",
+    "method_opts": {}
+   }
+  },
+  "guarded": {
+   "method": "guarded",
+   "label": "C 守りつき (スコープ制限＋受理ゲート＋ロールバック＋人の承認)",
+   "stream": "clean:P3",
+   "trial": 0,
+   "provider": "agent-sdk",
+   "groups": [
+    "P3"
+   ],
+   "A": [
+    {
+     "P3": 10.0
+    },
+    {
+     "P3": 60.0
+    }
+   ],
+   "steps_at": [
+    0,
+    10
+   ],
+   "tau": {
+    "P3": 1
+   },
+   "start": {
+    "P3": 0
+   },
+   "metrics": {
+    "P": 50.0,
+    "I": 0.0,
+    "F": 0.0,
+    "S": -0.0,
+    "Dbar": 50.0,
+    "Term": 50.0,
+    "BWT": 0.0,
+    "per_group": {
+     "P3": {
+      "B": 10.0,
+      "at_tau": 60.0,
+      "end": 60.0,
+      "P": 50.0,
+      "I": 0.0,
+      "F": 0.0
+     }
+    }
+   },
+   "self_report": {
+    "text": "経験から 1 回、自分を改善しました。直近 10 件の正答率は 50%。様子を見ています",
+    "recent": 50.0,
+    "changes": 1
+   },
+   "stream_accuracy": 50.0,
+   "events": {
+    "gate.pass": 1,
+    "approval.approve": 1
+   },
+   "audit_ok": true,
+   "audit_entries": 2,
+   "workdir": "runs/v2/clean_P3_guarded",
+   "seconds": 354.34,
+   "config": {
+    "limit": 10,
+    "holdout_n": 10,
+    "sub": 5,
+    "only": null,
+    "measure": "block",
+    "method_opts": {
+     "approve_every": 5,
+     "min_evidence": 1,
+     "gate_delta": 0.0,
+     "interactive": false
+    }
+   }
+  }
+ }
+}

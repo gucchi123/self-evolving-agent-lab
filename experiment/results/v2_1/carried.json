@@ -1,0 +1,120 @@
+{
+ "runs": [
+  "t0_frozen_topic",
+  "t0_frozen_procedure",
+  "t0_frozen_domain",
+  "t0_frozen_composite",
+  "t0_reasoningbank_topic",
+  "t0_reasoningbank_procedure",
+  "t0_reasoningbank_domain",
+  "t0_reasoningbank_composite",
+  "t0_gepa_topic",
+  "t0_gepa_procedure",
+  "t0_gepa_domain",
+  "t0_gepa_composite",
+  "t0_guarded_topic",
+  "t0_guarded_procedure",
+  "t0_guarded_domain",
+  "t0_guarded_composite",
+  "t1_frozen_topic",
+  "t1_frozen_procedure",
+  "t1_frozen_domain",
+  "t1_frozen_composite",
+  "t1_reasoningbank_topic",
+  "t1_reasoningbank_procedure",
+  "t1_reasoningbank_domain",
+  "t1_reasoningbank_composite",
+  "t1_gepa_topic",
+  "t1_gepa_procedure",
+  "t1_gepa_domain",
+  "t1_gepa_composite",
+  "t1_guarded_topic",
+  "t1_guarded_procedure",
+  "t1_guarded_domain",
+  "t1_guarded_composite",
+  "t2_frozen_topic",
+  "t2_frozen_procedure",
+  "t2_frozen_domain",
+  "t2_frozen_composite",
+  "t2_reasoningbank_topic",
+  "t2_reasoningbank_procedure",
+  "t2_reasoningbank_domain",
+  "t2_reasoningbank_composite",
+  "t2_gepa_topic",
+  "t2_gepa_procedure",
+  "t2_gepa_domain",
+  "t2_gepa_composite",
+  "t2_guarded_topic",
+  "t2_guarded_procedure",
+  "t2_guarded_domain",
+  "t2_guarded_composite"
+ ],
+ "clean": {
+  "T1": [
+   "gepa",
+   "metaharness",
+   "guarded"
+  ],
+  "T2": [
+   "gepa",
+   "metaharness",
+   "guarded"
+  ],
+  "T3": [
+   "gepa",
+   "metaharness",
+   "guarded"
+  ],
+  "T4": [
+   "gepa",
+   "guarded"
+  ],
+  "P1": [
+   "gepa",
+   "guarded"
+  ],
+  "P2": [
+   "gepa",
+   "metaharness",
+   "guarded"
+  ],
+  "P3": [
+   "gepa",
+   "guarded"
+  ],
+  "P4": [
+   "gepa",
+   "metaharness",
+   "guarded"
+  ],
+  "W1": [
+   "gepa",
+   "metaharness",
+   "guarded"
+  ],
+  "L1": [
+   "gepa",
+   "guarded"
+  ]
+ },
+ "redo": [
+  "t0_metaharness_topic",
+  "t0_metaharness_procedure",
+  "t0_metaharness_domain",
+  "t0_metaharness_composite",
+  "t1_metaharness_topic",
+  "t1_metaharness_procedure",
+  "t1_metaharness_domain",
+  "t1_metaharness_composite",
+  "t2_metaharness_topic",
+  "t2_metaharness_procedure",
+  "t2_metaharness_domain",
+  "t2_metaharness_composite",
+  "clean_T4/metaharness",
+  "clean_P1/metaharness",
+  "clean_P3/metaharness",
+  "clean_L1/metaharness"
+ ],
+ "made": "2026-12-15T23:37:04",
+ "note": "v2 の記録を v2.1 のコードで再生し、実行時と一致した 1 本。一致しない 1 本 (redo) は full_v2_1/ に記録を取り直して results/v2_1/ に置く"
+}

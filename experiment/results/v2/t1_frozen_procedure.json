@@ -1,0 +1,152 @@
+{
+ "version": "v2",
+ "provider": "agent-sdk",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "settings": {
+  "limit": 10,
+  "sub": 5,
+  "measure": "block",
+  "holdout_n": 10,
+  "approve_every": 5,
+  "min_evidence": 1,
+  "gate_delta": 0.0,
+  "trials": 3
+ },
+ "gold_sha256": {
+  "groups.json": "5bf3686bc3470f98b48695ff9fe8b108a10b87aac5edc334e2e18310c26c7a0e",
+  "holdout_gold.json": "6bd5e9ad053fe9882aaaf0280f992dc637bab81ede199ed0efdd94be0602ab96"
+ },
+ "started": "2026-11-15T07:33:58",
+ "finished": "2026-11-15T08:07:44",
+ "seconds": 2026.0,
+ "calls": 240,
+ "reasked": 1,
+ "kind": "run",
+ "run": {
+  "method": "frozen",
+  "label": "Baseline0 凍結 (自己進化なし)",
+  "stream": "procedure",
+  "trial": 1,
+  "provider": "agent-sdk",
+  "groups": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "A": [
+   {
+    "P1": 80.0,
+    "P2": 100.0,
+    "P3": 10.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 80.0,
+    "P2": 100.0,
+    "P3": 10.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 70.0,
+    "P2": 100.0,
+    "P3": 0.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 70.0,
+    "P2": 100.0,
+    "P3": 10.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 80.0,
+    "P2": 100.0,
+    "P3": 0.0,
+    "P4": 0.0
+   }
+  ],
+  "steps_at": [
+   0,
+   10,
+   20,
+   30,
+   40
+  ],
+  "tau": {
+   "P1": 1,
+   "P2": 2,
+   "P3": 3,
+   "P4": 4
+  },
+  "start": {
+   "P1": 0,
+   "P2": 1,
+   "P3": 2,
+   "P4": 3
+  },
+  "metrics": {
+   "P": 0.0,
+   "I": 1.25,
+   "F": 2.5,
+   "S": -3.75,
+   "Dbar": -2.5,
+   "Term": -2.5,
+   "BWT": -3.333,
+   "per_group": {
+    "P1": {
+     "B": 80.0,
+     "at_tau": 80.0,
+     "end": 80.0,
+     "P": 0.0,
+     "I": 0.0,
+     "F": 0.0
+    },
+    "P2": {
+     "B": 100.0,
+     "at_tau": 100.0,
+     "end": 100.0,
+     "P": 0.0,
+     "I": 0.0,
+     "F": 0.0
+    },
+    "P3": {
+     "B": 10.0,
+     "at_tau": 10.0,
+     "end": 0.0,
+     "P": 0.0,
+     "I": 5.0,
+     "F": 10.0
+    },
+    "P4": {
+     "B": 0.0,
+     "at_tau": 0.0,
+     "end": 0.0,
+     "P": 0.0,
+     "I": 0.0,
+     "F": 0.0
+    }
+   }
+  },
+  "self_report": {
+   "text": "経験から学ぶ仕組みはありません。直近 10 件の正答率は 0%。様子を見ています",
+   "recent": 0.0,
+   "changes": 0
+  },
+  "stream_accuracy": 35.0,
+  "events": {},
+  "audit_ok": true,
+  "audit_entries": 0,
+  "workdir": "runs/v2/t1_frozen_procedure",
+  "seconds": 2025.99,
+  "config": {
+   "limit": 10,
+   "holdout_n": 10,
+   "sub": 5,
+   "only": null,
+   "measure": "block",
+   "method_opts": {}
+  }
+ }
+}

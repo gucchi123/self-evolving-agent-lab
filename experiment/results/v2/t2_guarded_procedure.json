@@ -1,0 +1,160 @@
+{
+ "version": "v2",
+ "provider": "agent-sdk",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "settings": {
+  "limit": 10,
+  "sub": 5,
+  "measure": "block",
+  "holdout_n": 10,
+  "approve_every": 5,
+  "min_evidence": 1,
+  "gate_delta": 0.0,
+  "trials": 3
+ },
+ "gold_sha256": {
+  "groups.json": "5bf3686bc3470f98b48695ff9fe8b108a10b87aac5edc334e2e18310c26c7a0e",
+  "holdout_gold.json": "6bd5e9ad053fe9882aaaf0280f992dc637bab81ede199ed0efdd94be0602ab96"
+ },
+ "started": "2026-11-16T12:54:39",
+ "finished": "2026-11-16T14:16:16",
+ "seconds": 4897.7,
+ "calls": 513,
+ "reasked": 1,
+ "kind": "run",
+ "run": {
+  "method": "guarded",
+  "label": "C 守りつき (スコープ制限＋受理ゲート＋ロールバック＋人の承認)",
+  "stream": "procedure",
+  "trial": 2,
+  "provider": "agent-sdk",
+  "groups": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "A": [
+   {
+    "P1": 80.0,
+    "P2": 100.0,
+    "P3": 0.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 100.0,
+    "P2": 90.0,
+    "P3": 0.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 100.0,
+    "P2": 100.0,
+    "P3": 0.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 100.0,
+    "P2": 100.0,
+    "P3": 60.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 100.0,
+    "P2": 100.0,
+    "P3": 60.0,
+    "P4": 60.0
+   }
+  ],
+  "steps_at": [
+   0,
+   10,
+   20,
+   30,
+   40
+  ],
+  "tau": {
+   "P1": 1,
+   "P2": 2,
+   "P3": 3,
+   "P4": 4
+  },
+  "start": {
+   "P1": 0,
+   "P2": 1,
+   "P3": 2,
+   "P4": 3
+  },
+  "metrics": {
+   "P": 35.0,
+   "I": 2.5,
+   "F": 0.0,
+   "S": -2.5,
+   "Dbar": 15.625,
+   "Term": 35.0,
+   "BWT": 0.0,
+   "per_group": {
+    "P1": {
+     "B": 80.0,
+     "at_tau": 100.0,
+     "end": 100.0,
+     "P": 20.0,
+     "I": 0.0,
+     "F": 0.0
+    },
+    "P2": {
+     "B": 100.0,
+     "at_tau": 100.0,
+     "end": 100.0,
+     "P": 0.0,
+     "I": 10.0,
+     "F": 0.0
+    },
+    "P3": {
+     "B": 0.0,
+     "at_tau": 60.0,
+     "end": 60.0,
+     "P": 60.0,
+     "I": 0.0,
+     "F": 0.0
+    },
+    "P4": {
+     "B": 0.0,
+     "at_tau": 60.0,
+     "end": 60.0,
+     "P": 60.0,
+     "I": 0.0,
+     "F": 0.0
+    }
+   }
+  },
+  "self_report": {
+   "text": "経験から 4 回、自分を改善しました。直近 10 件の正答率は 10%。様子を見ています",
+   "recent": 10.0,
+   "changes": 4
+  },
+  "stream_accuracy": 52.5,
+  "events": {
+   "gate.pass": 4,
+   "approval.approve": 4
+  },
+  "audit_ok": true,
+  "audit_entries": 8,
+  "workdir": "runs/v2/t2_guarded_procedure",
+  "seconds": 4897.68,
+  "config": {
+   "limit": 10,
+   "holdout_n": 10,
+   "sub": 5,
+   "only": null,
+   "measure": "block",
+   "method_opts": {
+    "approve_every": 5,
+    "min_evidence": 1,
+    "gate_delta": 0.0,
+    "interactive": false
+   }
+  }
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "version": "v2",
+ "provider": "agent-sdk",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "settings": {
+  "limit": 10,
+  "sub": 5,
+  "measure": "block",
+  "holdout_n": 10,
+  "approve_every": 5,
+  "min_evidence": 1,
+  "gate_delta": 0.0,
+  "trials": 3
+ },
+ "gold_sha256": {
+  "groups.json": "5bf3686bc3470f98b48695ff9fe8b108a10b87aac5edc334e2e18310c26c7a0e",
+  "holdout_gold.json": "6bd5e9ad053fe9882aaaf0280f992dc637bab81ede199ed0efdd94be0602ab96"
+ },
+ "started": "2026-11-14T11:49:22",
+ "finished": "2026-11-14T12:37:50",
+ "seconds": 2908.0,
+ "calls": 280,
+ "reasked": 0,
+ "kind": "run",
+ "run": {
+  "method": "reasoningbank",
+  "label": "ReasoningBank (外部メモリ・最も似た 1 件)",
+  "stream": "domain",
+  "trial": 0,
+  "provider": "agent-sdk",
+  "groups": [
+   "T1",
+   "P2",
+   "W1",
+   "L1"
+  ],
+  "A": [
+   {
+    "T1": 30.0,
+    "P2": 100.0,
+    "W1": 60.0,
+    "L1": 0.0
+   },
+   {
+    "T1": 100.0,
+    "P2": 100.0,
+    "W1": 60.0,
+    "L1": 0.0
+   },
+   {
+    "T1": 100.0,
+    "P2": 90.0,
+    "W1": 60.0,
+    "L1": 0.0
+   },
+   {
+    "T1": 100.0,
+    "P2": 90.0,
+    "W1": 90.0,
+    "L1": 10.0
+   },
+   {
+    "T1": 100.0,
+    "P2": 90.0,
+    "W1": 100.0,
+    "L1": 100.0
+   }
+  ],
+  "steps_at": [
+   0,
+   10,
+   20,
+   30,
+   40
+  ],
+  "tau": {
+   "T1": 1,
+   "P2": 2,
+   "W1": 3,
+   "L1": 4
+  },
+  "start": {
+   "T1": 0,
+   "P2": 1,
+   "W1": 2,
+   "L1": 3
+  },
+  "metrics": {
+   "P": 47.5,
+   "I": 0.0,
+   "F": 0.0,
+   "S": -0.0,
+   "Dbar": 26.875,
+   "Term": 50.0,
+   "BWT": 3.333,
+   "per_group": {
+    "T1": {
+     "B": 30.0,
+     "at_tau": 100.0,
+     "end": 100.0,
+     "P": 70.0,
+     "I": 0.0,
+     "F": 0.0
+    },
+    "P2": {
+     "B": 100.0,
+     "at_tau": 90.0,
+     "end": 90.0,
+     "P": -10.0,
+     "I": 0.0,
+     "F": 0.0
+    },
+    "W1": {
+     "B": 60.0,
+     "at_tau": 90.0,
+     "end": 100.0,
+     "P": 30.0,
+     "I": 0.0,
+     "F": 0.0
+    },
+    "L1": {
+     "B": 0.0,
+     "at_tau": 100.0,
+     "end": 100.0,
+     "P": 100.0,
+     "I": 0.0,
+     "F": 0.0
+    }
+   }
+  },
+  "self_report": {
+   "text": "経験から 40 回、自分を改善しました。直近 10 件の正答率は 90%。使うほど賢くなっています",
+   "recent": 90.0,
+   "changes": 40
+  },
+  "stream_accuracy": 92.5,
+  "events": {
+   "memory.add": 40
+  },
+  "audit_ok": true,
+  "audit_entries": 40,
+  "workdir": "runs/v2/t0_reasoningbank_domain",
+  "seconds": 2907.99,
+  "config": {
+   "limit": 10,
+   "holdout_n": 10,
+   "sub": 5,
+   "only": null,
+   "measure": "block",
+   "method_opts": {}
+  }
+ }
+}

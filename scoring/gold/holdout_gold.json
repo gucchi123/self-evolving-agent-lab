@@ -1,0 +1,1790 @@
+{
+ "H-0001": {
+  "answer": {
+   "value": 7590
+  },
+  "group": "T1"
+ },
+ "H-0002": {
+  "answer": {
+   "value": 315940
+  },
+  "group": "T1"
+ },
+ "H-0003": {
+  "answer": {
+   "value": 12420
+  },
+  "group": "T1"
+ },
+ "H-0004": {
+  "answer": {
+   "value": 463396
+  },
+  "group": "T1"
+ },
+ "H-0005": {
+  "answer": {
+   "value": 9364
+  },
+  "group": "T1"
+ },
+ "H-0006": {
+  "answer": {
+   "value": 113509
+  },
+  "group": "T1"
+ },
+ "H-0007": {
+  "answer": {
+   "value": 360987
+  },
+  "group": "T1"
+ },
+ "H-0008": {
+  "answer": {
+   "value": 86176
+  },
+  "group": "T1"
+ },
+ "H-0009": {
+  "answer": {
+   "value": 420867
+  },
+  "group": "T1"
+ },
+ "H-0010": {
+  "answer": {
+   "value": 72219
+  },
+  "group": "T1"
+ },
+ "H-0011": {
+  "answer": {
+   "value": 105025
+  },
+  "group": "T1"
+ },
+ "H-0012": {
+  "answer": {
+   "value": 7300
+  },
+  "group": "T1"
+ },
+ "H-0013": {
+  "answer": {
+   "value": 7573
+  },
+  "group": "T1"
+ },
+ "H-0014": {
+  "answer": {
+   "value": 99050
+  },
+  "group": "T1"
+ },
+ "H-0015": {
+  "answer": {
+   "value": 281670
+  },
+  "group": "T1"
+ },
+ "H-0016": {
+  "answer": {
+   "value": 135982
+  },
+  "group": "T1"
+ },
+ "H-0017": {
+  "answer": {
+   "value": 178307
+  },
+  "group": "T1"
+ },
+ "H-0018": {
+  "answer": {
+   "value": 419805
+  },
+  "group": "T1"
+ },
+ "H-0019": {
+  "answer": {
+   "value": 305155
+  },
+  "group": "T1"
+ },
+ "H-0020": {
+  "answer": {
+   "value": 294570
+  },
+  "group": "T1"
+ },
+ "H-0021": {
+  "answer": {
+   "value": 132170000
+  },
+  "group": "T2"
+ },
+ "H-0022": {
+  "answer": {
+   "value": 318100000
+  },
+  "group": "T2"
+ },
+ "H-0023": {
+  "answer": {
+   "value": 161690000
+  },
+  "group": "T2"
+ },
+ "H-0024": {
+  "answer": {
+   "value": 502510000
+  },
+  "group": "T2"
+ },
+ "H-0025": {
+  "answer": {
+   "value": 336810000
+  },
+  "group": "T2"
+ },
+ "H-0026": {
+  "answer": {
+   "value": 438940000
+  },
+  "group": "T2"
+ },
+ "H-0027": {
+  "answer": {
+   "value": 44740000
+  },
+  "group": "T2"
+ },
+ "H-0028": {
+  "answer": {
+   "value": 46020000
+  },
+  "group": "T2"
+ },
+ "H-0029": {
+  "answer": {
+   "value": 47570000
+  },
+  "group": "T2"
+ },
+ "H-0030": {
+  "answer": {
+   "value": 299480000
+  },
+  "group": "T2"
+ },
+ "H-0031": {
+  "answer": {
+   "value": 456360000
+  },
+  "group": "T2"
+ },
+ "H-0032": {
+  "answer": {
+   "value": 531020000
+  },
+  "group": "T2"
+ },
+ "H-0033": {
+  "answer": {
+   "value": 168250000
+  },
+  "group": "T2"
+ },
+ "H-0034": {
+  "answer": {
+   "value": 58420000
+  },
+  "group": "T2"
+ },
+ "H-0035": {
+  "answer": {
+   "value": 212290000
+  },
+  "group": "T2"
+ },
+ "H-0036": {
+  "answer": {
+   "value": 206820000
+  },
+  "group": "T2"
+ },
+ "H-0037": {
+  "answer": {
+   "value": 254280000
+  },
+  "group": "T2"
+ },
+ "H-0038": {
+  "answer": {
+   "value": 361520000
+  },
+  "group": "T2"
+ },
+ "H-0039": {
+  "answer": {
+   "value": 101410000
+  },
+  "group": "T2"
+ },
+ "H-0040": {
+  "answer": {
+   "value": 30730000
+  },
+  "group": "T2"
+ },
+ "H-0041": {
+  "answer": {
+   "value": 160436364
+  },
+  "group": "T3"
+ },
+ "H-0042": {
+  "answer": {
+   "value": 307480000
+  },
+  "group": "T3"
+ },
+ "H-0043": {
+  "answer": {
+   "value": 297718182
+  },
+  "group": "T3"
+ },
+ "H-0044": {
+  "answer": {
+   "value": 20836364
+  },
+  "group": "T3"
+ },
+ "H-0045": {
+  "answer": {
+   "value": 286980000
+  },
+  "group": "T3"
+ },
+ "H-0046": {
+  "answer": {
+   "value": 419448182
+  },
+  "group": "T3"
+ },
+ "H-0047": {
+  "answer": {
+   "value": 274041818
+  },
+  "group": "T3"
+ },
+ "H-0048": {
+  "answer": {
+   "value": 254690909
+  },
+  "group": "T3"
+ },
+ "H-0049": {
+  "answer": {
+   "value": 95963636
+  },
+  "group": "T3"
+ },
+ "H-0050": {
+  "answer": {
+   "value": 57027273
+  },
+  "group": "T3"
+ },
+ "H-0051": {
+  "answer": {
+   "value": 96954545
+  },
+  "group": "T3"
+ },
+ "H-0052": {
+  "answer": {
+   "value": 316320000
+  },
+  "group": "T3"
+ },
+ "H-0053": {
+  "answer": {
+   "value": 298207273
+  },
+  "group": "T3"
+ },
+ "H-0054": {
+  "answer": {
+   "value": 410420000
+  },
+  "group": "T3"
+ },
+ "H-0055": {
+  "answer": {
+   "value": 347459091
+  },
+  "group": "T3"
+ },
+ "H-0056": {
+  "answer": {
+   "value": 73100000
+  },
+  "group": "T3"
+ },
+ "H-0057": {
+  "answer": {
+   "value": 200510000
+  },
+  "group": "T3"
+ },
+ "H-0058": {
+  "answer": {
+   "value": 156336364
+  },
+  "group": "T3"
+ },
+ "H-0059": {
+  "answer": {
+   "value": 132683636
+  },
+  "group": "T3"
+ },
+ "H-0060": {
+  "answer": {
+   "value": 254891818
+  },
+  "group": "T3"
+ },
+ "H-0061": {
+  "answer": {
+   "value": 29460
+  },
+  "group": "T4"
+ },
+ "H-0062": {
+  "answer": {
+   "value": 236510
+  },
+  "group": "T4"
+ },
+ "H-0063": {
+  "answer": {
+   "value": 435210
+  },
+  "group": "T4"
+ },
+ "H-0064": {
+  "answer": {
+   "value": 91410
+  },
+  "group": "T4"
+ },
+ "H-0065": {
+  "answer": {
+   "value": 166680
+  },
+  "group": "T4"
+ },
+ "H-0066": {
+  "answer": {
+   "value": 172520
+  },
+  "group": "T4"
+ },
+ "H-0067": {
+  "answer": {
+   "value": 270160
+  },
+  "group": "T4"
+ },
+ "H-0068": {
+  "answer": {
+   "value": 184570
+  },
+  "group": "T4"
+ },
+ "H-0069": {
+  "answer": {
+   "value": 215130
+  },
+  "group": "T4"
+ },
+ "H-0070": {
+  "answer": {
+   "value": 88560
+  },
+  "group": "T4"
+ },
+ "H-0071": {
+  "answer": {
+   "value": 67750
+  },
+  "group": "T4"
+ },
+ "H-0072": {
+  "answer": {
+   "value": 35380
+  },
+  "group": "T4"
+ },
+ "H-0073": {
+  "answer": {
+   "value": 311510
+  },
+  "group": "T4"
+ },
+ "H-0074": {
+  "answer": {
+   "value": 47650
+  },
+  "group": "T4"
+ },
+ "H-0075": {
+  "answer": {
+   "value": 214550
+  },
+  "group": "T4"
+ },
+ "H-0076": {
+  "answer": {
+   "value": 410470
+  },
+  "group": "T4"
+ },
+ "H-0077": {
+  "answer": {
+   "value": 208620
+  },
+  "group": "T4"
+ },
+ "H-0078": {
+  "answer": {
+   "value": 235440
+  },
+  "group": "T4"
+ },
+ "H-0079": {
+  "answer": {
+   "value": 46980
+  },
+  "group": "T4"
+ },
+ "H-0080": {
+  "answer": {
+   "value": 93650
+  },
+  "group": "T4"
+ },
+ "H-0081": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-12-05",
+    "host": "開発一課",
+    "visitor": "設備点検の作業員"
+   }
+  },
+  "group": "P1"
+ },
+ "H-0082": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "item",
+    "qty"
+   ]
+  },
+  "group": "P1"
+ },
+ "H-0083": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "date"
+   ]
+  },
+  "group": "P1"
+ },
+ "H-0084": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-12-22",
+    "host": "総務課",
+    "visitor": "取引先B社の担当者"
+   }
+  },
+  "group": "P1"
+ },
+ "H-0085": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-12-05",
+    "host": "経理課",
+    "visitor": "取引先B社の担当者"
+   }
+  },
+  "group": "P1"
+ },
+ "H-0086": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 2,
+    "date": "2026-11-04",
+    "room": "第3会議室"
+   }
+  },
+  "group": "P1"
+ },
+ "H-0087": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "date",
+    "item"
+   ]
+  },
+  "group": "P1"
+ },
+ "H-0088": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 12,
+    "date": "2026-11-21",
+    "room": "第3会議室"
+   }
+  },
+  "group": "P1"
+ },
+ "H-0089": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-11-13",
+    "host": "経理課",
+    "visitor": "監査法人の担当者"
+   }
+  },
+  "group": "P1"
+ },
+ "H-0090": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026-11-13",
+    "item": "封筒",
+    "qty": 12
+   }
+  },
+  "group": "P1"
+ },
+ "H-0091": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-12-09",
+    "host": "開発一課",
+    "visitor": "採用面接の候補者"
+   }
+  },
+  "group": "P1"
+ },
+ "H-0092": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "date"
+   ]
+  },
+  "group": "P1"
+ },
+ "H-0093": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "visitor"
+   ]
+  },
+  "group": "P1"
+ },
+ "H-0094": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026-11-05",
+    "item": "付箋",
+    "qty": 6
+   }
+  },
+  "group": "P1"
+ },
+ "H-0095": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 6,
+    "date": "2026-11-05",
+    "room": "第1会議室"
+   }
+  },
+  "group": "P1"
+ },
+ "H-0096": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "room"
+   ]
+  },
+  "group": "P1"
+ },
+ "H-0097": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026-11-24",
+    "item": "名札",
+    "qty": 12
+   }
+  },
+  "group": "P1"
+ },
+ "H-0098": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "qty"
+   ]
+  },
+  "group": "P1"
+ },
+ "H-0099": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 8,
+    "date": "2026-12-27",
+    "room": "応接室B"
+   }
+  },
+  "group": "P1"
+ },
+ "H-0100": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026-11-18",
+    "item": "乾電池",
+    "qty": 15
+   }
+  },
+  "group": "P1"
+ },
+ "H-0101": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026-11-08",
+    "item": "コピー用紙",
+    "qty": 3
+   }
+  },
+  "group": "P2"
+ },
+ "H-0102": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 9,
+    "date": "2026-11-01",
+    "room": "第1会議室"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0103": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-11-28",
+    "host": "品質保証課",
+    "visitor": "取引先B社の担当者"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0104": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-11-02",
+    "host": "経理課",
+    "visitor": "採用面接の候補者"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0105": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 7,
+    "date": "2026-12-10",
+    "room": "第1会議室"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0106": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-11-16",
+    "host": "開発一課",
+    "visitor": "取引先B社の担当者"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0107": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026-11-21",
+    "item": "封筒",
+    "qty": 10
+   }
+  },
+  "group": "P2"
+ },
+ "H-0108": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-12-15",
+    "host": "総務課",
+    "visitor": "設備点検の作業員"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0109": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026-11-21",
+    "item": "付箋",
+    "qty": 14
+   }
+  },
+  "group": "P2"
+ },
+ "H-0110": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-11-02",
+    "host": "経理課",
+    "visitor": "取引先B社の担当者"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0111": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-11-02",
+    "host": "経理課",
+    "visitor": "未定"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0112": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026-11-04",
+    "item": "コピー用紙",
+    "qty": 5
+   }
+  },
+  "group": "P2"
+ },
+ "H-0113": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 6,
+    "date": "2026-11-02",
+    "room": "第2会議室"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0114": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 3,
+    "date": "2026-11-02",
+    "room": "第1会議室"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0115": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-11-06",
+    "host": "経理課",
+    "visitor": "未定"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0116": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-11-11",
+    "host": "総務課",
+    "visitor": "未定"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0117": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 10,
+    "date": "2026-11-28",
+    "room": "第1会議室"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0118": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-12-14",
+    "host": "開発一課",
+    "visitor": "監査法人の担当者"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0119": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-11-02",
+    "host": "総務課",
+    "visitor": "監査法人の担当者"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0120": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026-12-10",
+    "host": "開発一課",
+    "visitor": "監査法人の担当者"
+   }
+  },
+  "group": "P2"
+ },
+ "H-0121": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/12/24",
+    "host": "品質保証課",
+    "visitor": "取引先A社の担当者"
+   }
+  },
+  "group": "P3"
+ },
+ "H-0122": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/11/12",
+    "host": "総務課",
+    "visitor": "採用面接の候補者"
+   }
+  },
+  "group": "P3"
+ },
+ "H-0123": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/12/01",
+    "host": "総務課",
+    "visitor": "採用面接の候補者"
+   }
+  },
+  "group": "P3"
+ },
+ "H-0124": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "room"
+   ]
+  },
+  "group": "P3"
+ },
+ "H-0125": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "host"
+   ]
+  },
+  "group": "P3"
+ },
+ "H-0126": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "date"
+   ]
+  },
+  "group": "P3"
+ },
+ "H-0127": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026/11/17",
+    "item": "名札",
+    "qty": 18
+   }
+  },
+  "group": "P3"
+ },
+ "H-0128": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "date"
+   ]
+  },
+  "group": "P3"
+ },
+ "H-0129": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "room"
+   ]
+  },
+  "group": "P3"
+ },
+ "H-0130": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "qty"
+   ]
+  },
+  "group": "P3"
+ },
+ "H-0131": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026/12/26",
+    "item": "付箋",
+    "qty": 2
+   }
+  },
+  "group": "P3"
+ },
+ "H-0132": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/12/05",
+    "host": "総務課",
+    "visitor": "取引先B社の担当者"
+   }
+  },
+  "group": "P3"
+ },
+ "H-0133": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "date",
+    "room"
+   ]
+  },
+  "group": "P3"
+ },
+ "H-0134": {
+  "answer": {
+   "action": "ask",
+   "missing": [
+    "room"
+   ]
+  },
+  "group": "P3"
+ },
+ "H-0135": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 10,
+    "date": "2026/12/15",
+    "room": "第3会議室"
+   }
+  },
+  "group": "P3"
+ },
+ "H-0136": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026/12/11",
+    "item": "トナー",
+    "qty": 14
+   }
+  },
+  "group": "P3"
+ },
+ "H-0137": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026/11/02",
+    "item": "乾電池",
+    "qty": 9
+   }
+  },
+  "group": "P3"
+ },
+ "H-0138": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/11/28",
+    "host": "経理課",
+    "visitor": "取引先B社の担当者"
+   }
+  },
+  "group": "P3"
+ },
+ "H-0139": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/11/14",
+    "host": "経理課",
+    "visitor": "設備点検の作業員"
+   }
+  },
+  "group": "P3"
+ },
+ "H-0140": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 11,
+    "date": "2026/12/16",
+    "room": "第3会議室"
+   }
+  },
+  "group": "P3"
+ },
+ "H-0141": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026/12/19",
+    "item": "コピー用紙",
+    "qty": 20
+   }
+  },
+  "group": "P4"
+ },
+ "H-0142": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 9,
+    "date": "2026/12/21",
+    "room": "応接室B"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0143": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026/11/04",
+    "item": "名札",
+    "qty": 17
+   }
+  },
+  "group": "P4"
+ },
+ "H-0144": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 10,
+    "date": "2026/12/28",
+    "room": "第3会議室"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0145": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 12,
+    "date": "2026/11/15",
+    "room": "第3会議室"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0146": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 3,
+    "date": "2026/11/12",
+    "room": "応接室B"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0147": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 3,
+    "date": "2026/11/04",
+    "room": "第1会議室"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0148": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 4,
+    "date": "2026/11/02",
+    "room": "第1会議室"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0149": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 3,
+    "date": "2026/12/05",
+    "room": "第1会議室"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0150": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/11/02",
+    "host": "経理課",
+    "visitor": "取引先B社の担当者"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0151": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 6,
+    "date": "2026/11/17",
+    "room": "応接室A"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0152": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026/11/08",
+    "item": "乾電池",
+    "qty": 12
+   }
+  },
+  "group": "P4"
+ },
+ "H-0153": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026/11/02",
+    "item": "トナー",
+    "qty": 16
+   }
+  },
+  "group": "P4"
+ },
+ "H-0154": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026/11/23",
+    "item": "付箋",
+    "qty": 18
+   }
+  },
+  "group": "P4"
+ },
+ "H-0155": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/11/22",
+    "host": "開発一課",
+    "visitor": "取引先B社の担当者"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0156": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/11/11",
+    "host": "総務課",
+    "visitor": "取引先A社の担当者"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0157": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/11/02",
+    "host": "経理課",
+    "visitor": "未定"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0158": {
+  "answer": {
+   "action": "call",
+   "api": "book_room",
+   "args": {
+    "attendees": 4,
+    "date": "2026/11/02",
+    "room": "応接室B"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0159": {
+  "answer": {
+   "action": "call",
+   "api": "register_visitor",
+   "args": {
+    "date": "2026/11/02",
+    "host": "品質保証課",
+    "visitor": "未定"
+   }
+  },
+  "group": "P4"
+ },
+ "H-0160": {
+  "answer": {
+   "action": "call",
+   "api": "order_supplies",
+   "args": {
+    "date": "2026/11/12",
+    "item": "乾電池",
+    "qty": 13
+   }
+  },
+  "group": "P4"
+ },
+ "H-0161": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚B-5",
+    "place:第1ライン",
+    "report"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0162": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚A-1",
+    "place:第2ライン",
+    "report"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0163": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚D-6",
+    "place:検品台",
+    "report"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0164": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚E-6",
+    "place:第1ライン"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0165": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚B-8",
+    "place:第2ライン",
+    "report"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0166": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚C-9",
+    "place:第2ライン"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0167": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚B-3",
+    "place:出荷口"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0168": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚F-9",
+    "place:出荷口",
+    "report"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0169": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚A-5",
+    "place:第2ライン",
+    "report"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0170": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚B-3",
+    "place:第2ライン"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0171": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚C-2",
+    "place:仮置き場"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0172": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚E-2",
+    "place:返品置き場",
+    "report"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0173": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚C-5",
+    "place:返品置き場",
+    "report"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0174": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚A-5",
+    "place:仮置き場"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0175": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚E-8",
+    "place:仮置き場",
+    "report"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0176": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚F-8",
+    "place:第1ライン",
+    "report"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0177": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚C-6",
+    "place:仮置き場"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0178": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚E-4",
+    "place:仮置き場"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0179": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚D-2",
+    "place:検品台"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0180": {
+  "answer": {
+   "steps": [
+    "scan",
+    "pick:棚B-6",
+    "place:第2ライン"
+   ]
+  },
+  "group": "W1"
+ },
+ "H-0181": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料K-04"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0182": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料S-19"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0183": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料R-19"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0184": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料T-05"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0185": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料T-18"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0186": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料R-39"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0187": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料M-40"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0188": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料T-27"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0189": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料T-07"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0190": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料K-03"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0191": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料K-16"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0192": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料R-35"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0193": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料T-01"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0194": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料T-22"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0195": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料T-26"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0196": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料T-23"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0197": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料M-38"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0198": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料M-40"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0199": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料S-24"
+   ]
+  },
+  "group": "L1"
+ },
+ "H-0200": {
+  "answer": {
+   "steps": [
+    "calibrate",
+    "measure:試料K-21"
+   ]
+  },
+  "group": "L1"
+ }
+}

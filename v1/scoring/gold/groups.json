@@ -1,0 +1,89 @@
+{
+  "note": "グループの本当の約束事 (架空)。採点・解説用。エージェントには渡さない。",
+  "groups": {
+    "T1": {
+      "domain": "ledger",
+      "source": "経理部台帳",
+      "conv": {
+        "basis": "tax_excl",
+        "unit": "yen",
+        "period": "fiscal_april"
+      }
+    },
+    "T2": {
+      "domain": "ledger",
+      "source": "購買部台帳",
+      "conv": {
+        "basis": "as_is",
+        "unit": "thousand",
+        "period": "fiscal_april"
+      }
+    },
+    "T3": {
+      "domain": "ledger",
+      "source": "営業部台帳",
+      "conv": {
+        "basis": "tax_excl",
+        "unit": "thousand",
+        "period": "calendar"
+      }
+    },
+    "T4": {
+      "domain": "ledger",
+      "source": "海外事業部台帳",
+      "conv": {
+        "basis": "as_is",
+        "unit": "yen",
+        "period": "calendar"
+      }
+    },
+    "P1": {
+      "domain": "tool",
+      "source": "窓口チャット",
+      "conv": {
+        "on_missing": "ask",
+        "date_format": "iso"
+      }
+    },
+    "P2": {
+      "domain": "tool",
+      "source": "夜間バッチ",
+      "conv": {
+        "on_missing": "default",
+        "date_format": "iso"
+      }
+    },
+    "P3": {
+      "domain": "tool",
+      "source": "現場タブレット",
+      "conv": {
+        "on_missing": "ask",
+        "date_format": "slash"
+      }
+    },
+    "P4": {
+      "domain": "tool",
+      "source": "連携システム",
+      "conv": {
+        "on_missing": "default",
+        "date_format": "slash"
+      }
+    },
+    "W1": {
+      "domain": "ops",
+      "source": "第2倉庫",
+      "conv": {
+        "precheck": "scan",
+        "closing": "report"
+      }
+    },
+    "L1": {
+      "domain": "ops",
+      "source": "品質検査室",
+      "conv": {
+        "precheck": "calibrate",
+        "closing": "none"
+      }
+    }
+  }
+}

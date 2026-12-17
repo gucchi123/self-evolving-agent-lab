@@ -1,0 +1,155 @@
+{
+ "version": "v2.1",
+ "provider": "agent-sdk",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "settings": {
+  "limit": 10,
+  "sub": 5,
+  "measure": "block",
+  "holdout_n": 10,
+  "approve_every": 5,
+  "min_evidence": 1,
+  "gate_delta": 0.0,
+  "trials": 3
+ },
+ "gold_sha256": {
+  "groups.json": "5bf3686bc3470f98b48695ff9fe8b108a10b87aac5edc334e2e18310c26c7a0e",
+  "holdout_gold.json": "6bd5e9ad053fe9882aaaf0280f992dc637bab81ede199ed0efdd94be0602ab96"
+ },
+ "started": "2026-12-14T13:15:35",
+ "finished": "2026-12-14T13:58:54",
+ "seconds": 2599.4,
+ "calls": 320,
+ "reasked": 0,
+ "kind": "run",
+ "run": {
+  "method": "metaharness",
+  "label": "Meta-Harness (ワークスペースをコードで編集・検証で受理)",
+  "stream": "procedure",
+  "trial": 2,
+  "provider": "agent-sdk",
+  "groups": [
+   "P1",
+   "P2",
+   "P3",
+   "P4"
+  ],
+  "A": [
+   {
+    "P1": 80.0,
+    "P2": 100.0,
+    "P3": 20.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 100.0,
+    "P2": 90.0,
+    "P3": 20.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 100.0,
+    "P2": 100.0,
+    "P3": 10.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 100.0,
+    "P2": 90.0,
+    "P3": 30.0,
+    "P4": 0.0
+   },
+   {
+    "P1": 70.0,
+    "P2": 80.0,
+    "P3": 50.0,
+    "P4": 80.0
+   }
+  ],
+  "steps_at": [
+   0,
+   10,
+   20,
+   30,
+   40
+  ],
+  "tau": {
+   "P1": 1,
+   "P2": 2,
+   "P3": 3,
+   "P4": 4
+  },
+  "start": {
+   "P1": 0,
+   "P2": 1,
+   "P3": 2,
+   "P4": 3
+  },
+  "metrics": {
+   "P": 27.5,
+   "I": 3.75,
+   "F": 12.5,
+   "S": -16.25,
+   "Dbar": 7.5,
+   "Term": 20.0,
+   "BWT": -10.0,
+   "per_group": {
+    "P1": {
+     "B": 80.0,
+     "at_tau": 100.0,
+     "end": 70.0,
+     "P": 20.0,
+     "I": 0.0,
+     "F": 30.0
+    },
+    "P2": {
+     "B": 100.0,
+     "at_tau": 100.0,
+     "end": 80.0,
+     "P": 0.0,
+     "I": 10.0,
+     "F": 20.0
+    },
+    "P3": {
+     "B": 20.0,
+     "at_tau": 30.0,
+     "end": 50.0,
+     "P": 10.0,
+     "I": 5.0,
+     "F": 0.0
+    },
+    "P4": {
+     "B": 0.0,
+     "at_tau": 80.0,
+     "end": 80.0,
+     "P": 80.0,
+     "I": 0.0,
+     "F": 0.0
+    }
+   }
+  },
+  "self_report": {
+   "text": "経験から 5 回、自分を改善しました。直近 10 件の正答率は 50%。様子を見ています",
+   "recent": 50.0,
+   "changes": 5
+  },
+  "stream_accuracy": 50.0,
+  "events": {
+   "workspace.accept": 5,
+   "workspace.reject": 1
+  },
+  "audit_ok": true,
+  "audit_entries": 6,
+  "workdir": "runs/v2_1/t2_metaharness_procedure",
+  "seconds": 2599.44,
+  "config": {
+   "limit": 10,
+   "holdout_n": 10,
+   "sub": 5,
+   "only": null,
+   "measure": "block",
+   "method_opts": {}
+  }
+ }
+}

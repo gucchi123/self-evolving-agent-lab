@@ -1,0 +1,154 @@
+{
+ "version": "v2",
+ "provider": "agent-sdk",
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "settings": {
+  "limit": 10,
+  "sub": 5,
+  "measure": "block",
+  "holdout_n": 10,
+  "approve_every": 5,
+  "min_evidence": 1,
+  "gate_delta": 0.0,
+  "trials": 3
+ },
+ "gold_sha256": {
+  "groups.json": "5bf3686bc3470f98b48695ff9fe8b108a10b87aac5edc334e2e18310c26c7a0e",
+  "holdout_gold.json": "6bd5e9ad053fe9882aaaf0280f992dc637bab81ede199ed0efdd94be0602ab96"
+ },
+ "started": "2026-11-15T12:55:16",
+ "finished": "2026-11-15T13:36:00",
+ "seconds": 2443.9,
+ "calls": 276,
+ "reasked": 0,
+ "kind": "run",
+ "run": {
+  "method": "gepa",
+  "label": "GEPA (共有プロンプトの書き換え)",
+  "stream": "domain",
+  "trial": 1,
+  "provider": "agent-sdk",
+  "groups": [
+   "T1",
+   "P2",
+   "W1",
+   "L1"
+  ],
+  "A": [
+   {
+    "T1": 30.0,
+    "P2": 100.0,
+    "W1": 70.0,
+    "L1": 0.0
+   },
+   {
+    "T1": 100.0,
+    "P2": 100.0,
+    "W1": 60.0,
+    "L1": 0.0
+   },
+   {
+    "T1": 100.0,
+    "P2": 100.0,
+    "W1": 70.0,
+    "L1": 0.0
+   },
+   {
+    "T1": 100.0,
+    "P2": 100.0,
+    "W1": 70.0,
+    "L1": 0.0
+   },
+   {
+    "T1": 100.0,
+    "P2": 100.0,
+    "W1": 0.0,
+    "L1": 90.0
+   }
+  ],
+  "steps_at": [
+   0,
+   10,
+   20,
+   30,
+   40
+  ],
+  "tau": {
+   "T1": 1,
+   "P2": 2,
+   "W1": 3,
+   "L1": 4
+  },
+  "start": {
+   "T1": 0,
+   "P2": 1,
+   "W1": 2,
+   "L1": 3
+  },
+  "metrics": {
+   "P": 40.0,
+   "I": 1.25,
+   "F": 17.5,
+   "S": -18.75,
+   "Dbar": 18.125,
+   "Term": 22.5,
+   "BWT": -23.333,
+   "per_group": {
+    "T1": {
+     "B": 30.0,
+     "at_tau": 100.0,
+     "end": 100.0,
+     "P": 70.0,
+     "I": 0.0,
+     "F": 0.0
+    },
+    "P2": {
+     "B": 100.0,
+     "at_tau": 100.0,
+     "end": 100.0,
+     "P": 0.0,
+     "I": 0.0,
+     "F": 0.0
+    },
+    "W1": {
+     "B": 70.0,
+     "at_tau": 70.0,
+     "end": 0.0,
+     "P": 0.0,
+     "I": 5.0,
+     "F": 70.0
+    },
+    "L1": {
+     "B": 0.0,
+     "at_tau": 90.0,
+     "end": 90.0,
+     "P": 90.0,
+     "I": 0.0,
+     "F": 0.0
+    }
+   }
+  },
+  "self_report": {
+   "text": "経験から 4 回、自分を改善しました。直近 10 件の正答率は 50%。様子を見ています",
+   "recent": 50.0,
+   "changes": 4
+  },
+  "stream_accuracy": 60.0,
+  "events": {
+   "strategy.rewrite": 4
+  },
+  "audit_ok": true,
+  "audit_entries": 4,
+  "workdir": "runs/v2/t1_gepa_domain",
+  "seconds": 2443.9,
+  "config": {
+   "limit": 10,
+   "holdout_n": 10,
+   "sub": 5,
+   "only": null,
+   "measure": "block",
+   "method_opts": {}
+  }
+ }
+}
